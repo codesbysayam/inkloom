@@ -37,6 +37,9 @@ env:
   RATE_LIMIT_ENABLED: "true"
   LOG_LEVEL: error
 
+permissions:
+  contents: read
+
 jobs:
   # ---------------------------------------------------------------------------
   # Fast feedback: anything that needs no database runs first and in parallel,
